@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aboutpage</title>
+</head>
+
+<body>
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f1e6;
+}
+/* Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#fff8e5;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#5b3d00;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+.btn{
+    background:#b86d00;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+/* Hero Section */
+.hero{
+    background:#efc20d;
+    padding:70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    font-size:65px;
+    margin-bottom:25px;
+    color:#111;
+}
+
+.hero-text p{
+    font-size:22px;
+    line-height:1.8;
+    color:#222;
+    margin-bottom:25px;
+}
+
+.hero img{
+    width:500px;
+    border-radius:30px;
+}
+
+/* Info Section */
+.info{
+    padding:70px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.box{
+    background:#fff8e5;
+    padding:35px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+.box h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.box p{
+    font-size:18px;
+    color:#444;
+    line-height:1.7;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    background:#f5f1e6;
+    padding:25px;
+    font-size:18px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-text{
+    width:100%;
+}
+
+.hero img{
+    width:100%;
+}
+
+.hero-text h1{
+    font-size:45px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+
+<header>
+    <div class="logo">Freshh</div>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="category.html">Category</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="btn">Order</button>
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+    <h1>About Us</h1>
+
+    <p>
+        We provide fresh organic fruits, vegetables, and healthy food directly
+        from farms to your table. Our mission is to give natural taste and better health.
+    </p>
+
+    <button class="btn">Learn More</button>
+</div>
+
+<img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=900" alt="About">
+
+</section>
+
+<section class="info">
+
+<div class="box">
+<h2>Our Mission</h2>
+<p>
+To deliver fresh and healthy organic products with premium quality.
+</p>
+</div>
+
+<div class="box">
+<h2>Our Vision</h2>
+<p>
+To become the best trusted organic food store for every family.
+</p>
+</div>
+
+<div class="box">
+<h2>Why Choose Us</h2>
+<p>
+100% natural products, fast delivery, and affordable prices.
+</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 Contrel Organic Food Website
+</footer>
+   
+</body>
+
+</html>

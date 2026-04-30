@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactpage</title>
+    </head>
+    
+    <body>
+       <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organic Fruit Landing Page</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f1e6;
+}
+
+
+/* Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#fff8e5;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#5b3d00;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+.btn{
+    background:#b86d00;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+/* Hero */
+.hero{
+    background:#efc20d;
+    padding:70px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:65px;
+    color:#111;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:22px;
+    color:#222;
+}
+
+/* Contact Section */
+.contact{
+    padding:70px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.info{
+    background:#fff8e5;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+.info h2{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.info p{
+    font-size:20px;
+    margin-bottom:15px;
+    color:#444;
+}
+
+.form-box{
+    background:#fff8e5;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+.form-box h2{
+    font-size:35px;
+    margin-bottom:25px;
+}
+
+input, textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:18px;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    background:#f3eee0;
+}
+
+textarea{
+    resize:none;
+    height:140px;
+}
+
+.form-box button{
+    background:#b87300;
+    color:white;
+    border:none;
+    padding:14px 30px;
+    border-radius:30px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    background:#f5f1e6;
+    padding:25px;
+    font-size:18px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+
+<header>
+    <div class="logo">Freshh</div>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="category.html">Category</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="btn">Order</button>
+</header>
+
+<section class="hero">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you anytime.</p>
+</section>
+
+<section class="contact">
+
+<div class="info">
+    <h2>Get In Touch</h2>
+    <p>📍 Address: Battambang, Cambodia</p>
+    <p>📞 Phone: +855 12 345 678</p>
+    <p>📧 Email: Freshh@email.com</p>
+    <p>🕒 Open: Mon - Sun / 8AM - 8PM</p>
+</div>
+
+<div class="form-box">
+    <h2>Send Message</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <input type="text" placeholder="Subject">
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Now</button>
+    </form>
+</div>
+
+</section>
+
+<footer>
+© 2026 Contrel Organic Food Website
+</footer>
+
+
+</body>
+</html>

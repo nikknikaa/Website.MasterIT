@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    </head>
+    
+    <body>
+       <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organic Fruit Landing Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f9f5e8;
+    color:#222;
+}
+
+/* Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#fff8e5;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#5b3d00;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+.btn{
+    background:#b86d00;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+/* Hero */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:150px;
+    background:#f4c517;
+}
+
+.hero-text{
+    width:45%;
+}
+
+.hero-text h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.hero img{
+    width:420px;
+    border-radius:20px;
+}
+
+/* Banner */
+.banner{
+    margin:60px;
+    background:#fff2cc;
+    border-radius:25px;
+    padding:40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.banner img{
+    width:280px;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-text{
+    width:100%;
+    margin-bottom:30px;
+}
+
+.hero img{
+    width:100%;
+}
+
+.banner{
+    flex-direction:column;
+    text-align:center;
+}
+
+.banner img{
+    margin-top:20px;
+}
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Freshh</div>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="category.html">Category</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="btn">Order</button>
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>Fresh Fruits Everyday</h1>
+        <p>
+            Healthy organic fruits directly from farm to your home.
+            Enjoy fresh taste with natural nutrition.
+        </p>
+
+        <button class="btn">Shop Now</button>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=800" alt="Fruits">
+
+</section>
+
+
+
+<footer>
+© 2026 Organic Food Website | All Rights Reserved
+</footer>
+
+</body>
+</html>

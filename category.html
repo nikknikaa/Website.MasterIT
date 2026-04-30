@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorypage</title>
+    
+</head>
+
+<body>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Category Page</title>
+
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, sans-serif;
+            }
+
+            body {
+                background: #f5f1e6;
+            }
+
+            /* Header */
+            header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 20px 60px;
+                background: #fff8e5;
+            }
+
+            .logo {
+                font-size: 28px;
+                font-weight: bold;
+                color: #5b3d00;
+            }
+
+            nav a {
+                margin: 0 15px;
+                text-decoration: none;
+                color: #333;
+                font-weight: bold;
+            }
+
+            .btn {
+                background: #b86d00;
+                color: white;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 20px;
+                cursor: pointer;
+            }
+
+            /* Hero */
+            .hero {
+                background: #efc20d;
+                padding: 70px;
+            }
+
+            .hero h1 {
+                text-align: center;
+                font-size: 65px;
+                color: #111;
+                margin-bottom: 50px;
+            }
+
+            /* Category Cards */
+            .container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 30px;
+            }
+
+            .card {
+                background: #fff8e5;
+                border-radius: 25px;
+                padding: 25px;
+                text-align: center;
+                box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+            }
+
+            .card img {
+                width: 220px;
+                height: 180px;
+                object-fit: cover;
+                border-radius: 20px;
+            }
+
+            .card h2 {
+                margin: 18px 0 10px;
+                font-size: 30px;
+            }
+
+            .card p {
+                font-size: 18px;
+                color: #444;
+                margin-bottom: 18px;
+            }
+
+            .card button {
+                background: #b87300;
+                color: white;
+                border: none;
+                padding: 12px 25px;
+                border-radius: 25px;
+                font-size: 18px;
+                cursor: pointer;
+            }
+
+            /* Footer */
+            footer {
+                text-align: center;
+                background: #f5f1e6;
+                padding: 25px;
+                font-size: 18px;
+            }
+
+            /* Responsive */
+            @media(max-width:768px) {
+
+                nav {
+                    flex-direction: column;
+                    gap: 20px;
+                }
+
+                .hero h1 {
+                    font-size: 45px;
+                }
+
+            }
+        </style>
+    </head>
+
+    <body>
+
+
+        <header>
+            <div class="logo">Freshh</div>
+
+            <nav>
+                <a href="home.html">Home</a>
+                <a href=about.html">About</a>
+                <a href="category.html">Category</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <button class="btn">Order</button>
+        </header>
+
+        <section class="hero">
+
+            <h1>Our Categories</h1>
+
+            <div class="container">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=600" alt="">
+                    <h2>Fresh Fruits</h2>
+                    <p>Sweet and healthy fruits everyday.</p>
+                    <button>View More</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600" alt="">
+                    <h2>Vegetables</h2>
+                    <p>Organic vegetables from farm.</p>
+                    <button>View More</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=600" alt="">
+                    <h2>Fresh Juice</h2>
+                    <p>Natural juice with vitamins.</p>
+                    <button>View More</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?w=600" alt="">
+                    <h2>Nuts</h2>
+                    <p>Healthy snacks and energy food.</p>
+                    <button>View More</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" alt="">
+                    <h2>Bakery</h2>
+                    <p>Fresh bread and bakery items.</p>
+                    <button>View More</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600" alt="">
+                    <h2>Salad</h2>
+                    <p>Green fresh salad for diet.</p>
+                    <button>View More</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 Contrel Organic Food Website
+        </footer>
+
+    </body>
+
+    </html>
+
+
+
+    
